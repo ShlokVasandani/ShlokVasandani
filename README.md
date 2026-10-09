@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shlok 👋
 
-<!--
-**ShlokVasandani/ShlokVasandani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agents and data products, mostly in Python and TypeScript, and I take them from idea to working demo at hackathons.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Jarvis](https://github.com/ShlokVasandani/jarvis)** (private) – provider-agnostic personal assistant for macOS with tool use, memory, planning and a permissions layer.
+- **[KhataPilot](https://github.com/ShlokVasandani/khatapilot)** – turns WhatsApp orders and invoices from small shops into structured records and a daily briefing (Nebius x NVIDIA hackathon).
+- **[Krev](https://github.com/ShlokVasandani/krev)** – forecasts medicine demand and stock-outs for India's public health supply chain, with federated learning across states (GDG Build with AI 2026).
+- **[NSE Backtester](https://github.com/ShlokVasandani/nse-backtester)** – from-scratch backtesting engine for Indian equities with corporate-action adjustment, real trading costs and taxes, and out-of-sample validation.
+- **[Dino](https://github.com/ShlokVasandani/DINO)** – matches shop-floor production reports to work orders (Smart India Hackathon 2026).
+- **[Sekai](https://github.com/ShlokVasandani/ai-itinerary-planner)** – deterministic travel itineraries for 20 cities from a hand-curated dataset.
+
+## Stack
+
+Python · TypeScript · React / Next.js · Streamlit · LLM APIs · machine learning · SQL
+
+## Currently
+
+Learning and building in AI agents, forecasting and quantitative finance.
